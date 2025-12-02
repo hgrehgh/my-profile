@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV de Taha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Story+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <style>
+        /* ===== Reset & Fonts ===== */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: Arial, sans-serif; /* texte lisible partout */
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: inherit; }
+
+        /* ===== Container ===== */
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* ===== Header / Hero ===== */
+        #header {
+            text-align: center;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        #header h1 {
+            font-family: 'Alumni Sans Pinstripe', sans-serif;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #4CAF50;
+        }
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #4CAF50;
+            margin-bottom: 15px;
+        }
+        #header p {
+            font-size: 1rem;
+            color: #333; /* texte plus foncé */
+        }
+
+        /* ===== Sections ===== */
+        section { margin-top: 30px; }
+        section h2 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 15px;
+            border-left: 5px solid #4CAF50;
+            padding-left: 10px;
+        }
+
+        /* ===== Cards ===== */
+        .flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .card {
+            flex: 1 1 200px;
+            background: #dcdcdc; /* fond gris plus foncé */
+            color: #111;          /* texte très lisible */
+            padding: 15px 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .card:hover {
+            background: #4CAF50;
+            color: #fff;
+            transform: translateY(-5px);
+        }
+
+        /* ===== Social Links ===== */
+        .social-card a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 8px;
+            background: #dcdcdc; /* fond gris clair */
+            color: #111;
+            transition: 0.3s;
+        }
+        .social-card a i { margin-right: 8px; }
+        .social-card a:hover {
+            background: #4CAF50;
+            color: #fff;
+        }
+
+        /* ===== CV Sections ===== */
+        .cv-section {
+            margin-top: 25px;
+        }
+        .cv-section h3 {
+            font-size: 1.2rem;
+            color: #4CAF50;
+            margin-bottom: 8px;
+        }
+        .cv-section p {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        /* ===== Responsive ===== */
+        @media(max-width: 600px) {
+            .flex { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- ===== Header / Hero ===== -->
+        <div id="header">
+            <h1>Bonjour, je suis Taha</h1>
+            <img src="https://media.licdn.com/dms/image/v2/D4D03AQEzRarDflfGsg/profile-displayphoto-shrink_400_400/B4DZWkoMvRGkAs-/0/1742223756874?e=1766016000&v=beta&t=GjohIfElurZGPr9ARs9T9Hd715_XxzzOamLNoq3nhU8" alt="Photo de Taha" class="profile-photo">
+            <p>Actuellement alternant en tant que <strong>Chargé de campagnes CRM chez Groupama</strong>, je poursuis un <strong>Master SDIDAM à Audencia</strong> après avoir complété un PGE à Brest Business School.</p>
+        </div>
+
+        <!-- ===== Section Mes passions ===== -->
+        <section id="passions">
+            <h2>Mes passions</h2>
+            <div class="flex">
+                <div class="card">Nature</div>
+                <div class="card">Écriture</div>
+            </div>
+        </section>
+
+        <!-- ===== Section CV ===== -->
+        <section id="cv">
+            <h2>Mon parcours</h2>
+
+            <div class="cv-section">
+                <h3>Expériences professionnelles</h3>
+                <p><strong>Chargé de campagnes CRM – Groupama</strong> (2023 - présent)</p>
+                <p>Gestion des campagnes marketing et analyse des données CRM.</p>
+            </div>
+
+            <div class="cv-section">
+                <h3>Formation</h3>
+                <p><strong>Master SDIDAM – Audencia</strong> (en cours)</p>
+                <p>PGE – Brest Business School</p>
+            </div>
+
+            <div class="cv-section">
+                <h3>Compétences</h3>
+                <div class="flex">
+                    <div class="card">Marketing</div>
+                    <div class="card">CRM</div>
+                    <div class="card">Analyse de données</div>
+                    <div class="card">Gestion de projet</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Section Suivez-moi ===== -->
+        <section id="socials">
+            <h2>Suivez-moi</h2>
+            <div class="flex social-card">
+                <a href="https://www.linkedin.com/in/mtaha-abidou/" target="_blank">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61553352895222" target="_blank">
+                    <i class="fab fa-facebook"></i> Facebook
+                </a>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
